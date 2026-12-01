@@ -4,7 +4,7 @@ An end-to-end **Business Analysis & Business Intelligence portfolio** built with
 
 
 <p align="center">
-  👉 <a href="https://andreibat97/github.io/Excel-PowerBI-BusinessDashboardsexcel_hr_case/hr_dashboard.html" target="_blank"><strong>Interactive Dashboard (Power BI simulation)</strong></a>
+  👉 <a href="https://andreibat97/github.io/Excel-PowerBI-BusinessDashboardsexcel_hr_case/hr_dashboard.html" target="_blank"><strong>Interactive Dashboard (HR - html dashboard)</strong></a>
 </p>
 
 <p align="center">
