@@ -1,35 +1,61 @@
-# End-to-End Data Cleaning & HR Analytics Portfolio (Excel, Interactive HTML & BI Reporting)
+# End-to-End Business Analysis Portfolio (Excel, BI Reporting, Interactive HTML for HR case)
 
-## Project Overview
-This repository showcases an end-to-end data preparation, transformation, and business intelligence workflow using **Zenco Corp’s HR Employee Directory (400 records across 7 departments)**. Designed to demonstrate expertise in **data cleaning, ETL formula engineering, and executive storytelling**, this project transforms raw, inconsistent HR records into an interactive HTML analytics dashboard and a stakeholder-ready PDF report[cite: 1].
+An end-to-end **Business Analysis & Business Intelligence portfolio** built with **Microsoft Excel**, **Power BI**, and **Interactive Web Reporting (HTML/JS)** to audit operational and HRIS records, build scalable reporting models, and translate raw workforce and commercial datasets into executive decisions.
 
 <p align="center">
   <img src="excel_files/excel_dashboard3.png" alt="Zenco Corp HR & Workplace Analytics Dashboard" width="850">
 </p>
 
 <p align="center">
-  👉 <a href="hr_dashboard.html" target="_blank"><strong>Interactive Web Dashboard (HTML)</strong></a> | 
-  📊 <a href="hr_dataset.xlsx" target="_blank"><strong>Cleaned Dataset & Formula Workbook (Excel)</strong></a>
+  👉 <a href="hr_dashboard.html" target="_blank"><strong>Interactive Excel Dashboard </strong></a>
 </p>
 
-## Tools & Skills Demonstrated
-- **Data Cleaning & Standardization (Microsoft Excel):** Automated text normalization (`TRIM`, `CLEAN`, `PROPER`, `UPPER`, `LOWER`), removal of hidden non-breaking spaces (`UNICHAR(160)`), composite ID generation, and delimited string parsing (`LEFT`, `MID`, `FIND`, `SUBSTITUTE`, `RIGHT`).
-- **Data Validation & Anomaly Detection:** Identification of trailing whitespace corruption (95 affected location records), truncated 2-to-3-digit extensions in uncleaned extracts, and standardized corporate email generation.
-- **Interactive Visualization & Analytics (HTML / JS / Chart.js):** Dynamic multi-filter dashboard featuring cross-filtering, statistical testing (two-proportion z-tests for contract mix), tenure cohort modeling, and a clickable Floor × Wing occupancy heatmap[cite: 1].
-- **Executive Data Storytelling (PDF Reporting):** Clear synthesis of workforce demographics, structural anomalies, and actionable recommendations for HR, IT, and Facilities stakeholders.
+</p>
 
-## Repository Contents
-- `hr_dataset.xlsx` – Two-stage Excel workbook containing the raw dirty exercise sheet (`hr_data_raw`) alongside the fully cleaned, formula-driven master dataset (`hr_dataset`) with standardized IDs, normalized names, corporate emails, tenure calculations, and parsed office locations.
-- `hr_dashboard.html` – Self-contained interactive web dashboard featuring dynamic filters (Department, Contract Type, Floor, Wing, Hire Year), automated statistical insights, and a searchable employee directory[cite: 1].
-- `Zenco_Corp_HR_Report.pdf` – Executive PDF summary detailing workforce KPIs, tenure trends, physical occupancy distribution, and data quality audit findings.
+## Business Problem
+Organizations frequently depend on fragmented spreadsheets containing hidden data-entry anomalies, truncated fields, and static reporting tables that obscure operational and people-related risks. Across four progressive business deliverables, this portfolio answers three core business questions:
+1. **HRIS Data Integrity & Audit Readiness:** How can messy employee directories (`Zenco Corp`, 205 records) be systematically cleaned, deduplicated, and standardized before executive aggregation?
+2. **Workforce Structure & Succession Risk:** Where do contract imbalances (`Full-Time` vs. `Part-Time`), long-tenure concentration, and physical office occupancy (`Floor × Wing`) create operational bottlenecks for HR and Facilities?
+3. **Commercial & Operational BI Reporting:** How can recurring business performance metrics be modeled across **Excel** and **Power BI** to replace manual reporting with interactive, decision-ready dashboards?
 
-## Data Cleaning Transformations & Key Business Insights
-- **String Parsing & Hidden Character Remediation:** Standardized 400 raw records by eliminating irregular casing in surnames (e.g., `BARRY` → `Barry`), stripping hidden non-breaking spaces across 95 location strings, normalizing `NorthEast` wing codes to `North`, and extracting clean 4-digit extensions.
-- **Workforce & Contract Mix Concentration:** Sales, Customer Service, and IT account for **71.3%** (285 of 400) of total headcount, with an overall split of **57.3% Full-Time (229)** and **42.8% Part-Time (171)**[cite: 1].
-- **Tenure & Succession Risk:** Over half of the workforce (**54.0%**) holds 10+ years of tenure (average **11.9 years**, median **12.2 years**), highlighting a critical need for institutional knowledge transfer and succession planning[cite: 1].
-- **Physical Occupancy Imbalance:** Floor 02 houses **46.3%** (185 employees) of the staff—more than double Floor 01 or Floor 03 (89 each) and 5× Floor 04 (37)—signaling a priority review for Facilities capacity planning[cite: 1].
+## Repository Structure
+- `excel_files/`: Multi-domain business analysis and reporting workbooks (`BusinessDashboard1.xlsx`, `BusinessDashboard2.xlsx`, `BusinessDashboard3.xlsx`).
+- `excel_hr_case/`: Flagship HR data cleaning workbook (`hr_dataset.xlsx`) and zero-backend interactive People Analytics dashboard (`hr_dashboard.html`).
+- `powerbi_files/`: Enterprise Business Intelligence report featuring Power Query ETL, relational data modeling, and DAX measures (`BusinessDashboard4.pbix`).
+- `LICENSE`: Repository usage license.
+- `README.md`: Project documentation and analytical methodology.
 
-## How to View
-1. **Excel Model:** Download `hr_dataset.xlsx` to inspect the side-by-side comparison between `hr_data_raw` and the dynamic cleaning formulas in `hr_dataset`.
-2. **Interactive Dashboard:** Open `hr_dashboard.html` in any web browser to filter metrics by department, contract type, hire year, or click directly on the Floor × Wing occupancy heatmap[cite: 1].
-3. **Executive Summary:** View the PDF report for a high-level walkthrough of findings and data governance recommendations.
+---
+
+## Tech Stack & Skills Demonstrated
+- **Data Cleaning & HRIS Auditing (Excel):** Whitespace trimming, delimiter string parsing, truncated extension recovery, primary key (`Emp ID`) validation, duplicate email collision detection, and decimal tenure standardization.
+- **Business Analysis & Modeling (Excel):** Structured tables, dynamic lookup formulas, multi-sheet aggregation, variance/trend analysis, pivot architecture, and executive KPI summary design (`BusinessDashboard1.xlsx` – `BusinessDashboard3.xlsx`).
+- **Enterprise BI & Data Modeling (Power BI):** Power Query transformations, star-schema relationships, DAX calculated measures, and interactive cross-filtering visuals (`BusinessDashboard4.pbix`).
+- **People Analytics & Statistical Validation (HTML / JS / Chart.js):** Two-proportion $z$-tests (95% confidence threshold), cohort segmentation, interactive `Floor × Wing` heatmaps, and dynamic executive storytelling (`hr_dashboard.html`).
+
+---
+
+## Data Pipeline & Methodology
+
+1. **Multi-Domain Business Reporting (`excel_files/BusinessDashboard1.xlsx` – `BusinessDashboard3.xlsx`):**
+   - Built progressive Excel analytical models covering core KPI tracking, period-over-period trend and variance analysis, and executive summary dashboards with dynamic slicers and conditional formatting.
+2. **Enterprise Power BI Architecture (`powerbi_files/BusinessDashboard4.pbix`):**
+   - Transformed raw business tables via Power Query, modeled relational dimensions and facts, and engineered DAX measures to deliver interactive executive filtering across key business drivers.
+3. **HRIS Data Cleaning & Quality Audit (`excel_hr_case/hr_dataset.xlsx`):**
+   - Parsed composite location strings (e.g., `02-NorthEast-2349  `) into clean **Floor**, **Wing** (`NorthEast` standardized to `North`), and **4-Digit Extension** columns.
+   - Flagged and recovered source extensions silently truncated to 2–3 digits (e.g., `49` $\rightarrow$ `2349`) by cross-referencing location codes.
+   - Verified `Emp ID` uniqueness while flagging shared/duplicate email addresses posing security and communication risks for HR and IT, and computed exact decimal tenure ($\text{Days} / 365.25$) from `Date of Hire`.
+
+---
+
+## Key Insights & Recommendations
+- **Succession & Knowledge-Retention Risk:** Over half of Zenco Corp's active workforce sits in the **10+ years** tenure bracket compared to recent hires (<2 years), signaling that HR leadership should prioritize **succession planning, leadership bench strength, and structured knowledge transfer** alongside routine onboarding.
+- **Contract Mix & Service-Critical Coverage:** Evaluating **Full-Time (`F`) vs. Part-Time (`P`)** ratios across departments—validated with two-proportion $z$-tests ($n \ge 8$)—highlights where part-time concentration in operational teams (such as **Customer Service** and **IT**) requires shift-coverage monitoring.
+- **Physical Workspace & HRIS Governance:** Occupancy density varies significantly across floors (with highest concentration on **Floor 2**), providing Facilities and HR with concrete headcount baselines to align desk capacity, while resolving flagged shared emails strengthens internal HRIS data hygiene.
+
+---
+
+## How to Reproduce
+1. Open the workbooks in `excel_files/` (`BusinessDashboard1.xlsx`, `BusinessDashboard2.xlsx`, `BusinessDashboard3.xlsx`) in Microsoft Excel or via the link in description to review the structured tables, formulas, and KPI dashboards.
+2. Open `powerbi_files/BusinessDashboard4.pbix` in **Power BI Desktop** to inspect the Power Query ETL steps, relational data model, DAX measures, and report visuals.
+3. Open `excel_hr_case/hr_dataset.xlsx` in Excel to review the raw and cleaned HRIS records, and open `excel_hr_case/hr_dashboard.html` directly in any web browser (or via GitHub Pages) to interact with the live People Analytics dashboard.
