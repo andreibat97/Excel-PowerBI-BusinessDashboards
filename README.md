@@ -4,7 +4,7 @@
 This repository showcases a collection of business dashboards and analytical reports built using **Microsoft Excel** and **Power BI**. Designed for executive decision-making, these projects transform raw business data into actionable insights, highlighting key performance indicators (KPIs), revenue trends, and operational efficiency.
 
 <p align="center">
-  <img src="excel files/excel_dashboard3.png" alt="Executive BI Dashboard" width="850">
+  <img src="excel_files/excel_dashboard3.png" alt="Executive BI Dashboard" width="850">
 </p>
 
 <p align="center">
