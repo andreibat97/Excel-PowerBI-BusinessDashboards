@@ -8,7 +8,7 @@ This repository showcases a collection of business dashboards and analytical rep
 </p>
 
 <p align="center">
-  👉 <a href="https://andreibat97.github.io/Sql-PowerBI-customer-churn-rfm/powerbi/dashboard_html.html" target="_blank"><strong>Interactive Dashboard (Power BI simulation)</strong></a>
+  👉 <a href="https://onedrive.live.com/personal/207ae506c9513f68/_layouts/15/Doc.aspx?sourcedoc=%7BAE79E77F-CFD6-4099-B6FF-94C3C142325B%7D&file=BusinessDash3.xlsx&action=default&mobileredirect=true" target="_blank"><strong>Interactive Dashboard (Excel file)</strong></a>
 </p>
 
 ## Tools & Skills Demonstrated
