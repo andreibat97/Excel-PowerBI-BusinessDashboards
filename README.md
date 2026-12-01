@@ -2,6 +2,11 @@
 
 An end-to-end **Business Analysis & Business Intelligence portfolio** built with **Microsoft Excel**, **Power BI**, and **Interactive Web Reporting (HTML/JS)** to audit operational and HRIS records, build scalable reporting models, and translate raw workforce and commercial datasets into executive decisions.
 
+
+<p align="center">
+  👉 <a href="https://andreibat97/github.io/Excel-PowerBI-BusinessDashboardsexcel_hr_case/hr_dashboard.html" target="_blank"><strong>Interactive Dashboard (Power BI simulation)</strong></a>
+</p>
+
 <p align="center">
   <img src="excel_files/excel_dashboard3.png" alt="Zenco Corp HR & Workplace Analytics Dashboard" width="850">
 </p>
