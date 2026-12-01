@@ -12,7 +12,7 @@ An end-to-end **Business Analysis & Business Intelligence portfolio** built with
 </p>
 
 <p align="center">
-  👉 <a href="hr_dashboard.html" target="_blank"><strong>Interactive Excel Dashboard </strong></a>
+  👉 <a href="https://1drv.ms/f/c/207ae506c9513f68/IgDaOhLmiQTfTpS2uZSYInbfAWburCjloKmMDT6HYjVMNdY" target="_blank"><strong>Interactive Excel Dashboard </strong></a>
 </p>
 
 </p>
