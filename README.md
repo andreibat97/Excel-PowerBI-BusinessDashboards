@@ -27,5 +27,4 @@ This repository showcases a collection of business dashboards and analytical rep
 * **[Insight 2]:** e.g., Highlighted seasonal dips in Q3, enabling proactive inventory adjustments.
 
 ## How to View
-1. Download the `.xlsx` files to explore the underlying datasets and Excel models.
-2. View the `.pdf` files directly in GitHub for an immediate preview of the final dashboard designs.
+Download the `.xlsx` files to explore the underlying datasets and Excel models or click on About link .
