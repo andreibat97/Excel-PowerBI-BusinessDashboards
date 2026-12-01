@@ -1,10 +1,13 @@
-# End-to-End Business Analysis Portfolio (Excel, BI Reporting, Interactive HTML for HR case)
+# End-to-End Business Analysis Portfolio (Excel, BI Reporting)
 
-An end-to-end **Business Analysis & Business Intelligence portfolio** built with **Microsoft Excel**, **Power BI**, and **Interactive Web Reporting (HTML/JS)** to audit operational and HRIS records, build scalable reporting models, and translate raw workforce and commercial datasets into executive decisions.
-
+An end-to-end **Business Analysis & Business Intelligence portfolio** built with **Microsoft Excel**, **Power BI** to audit operational and HRIS records, build scalable reporting models, and translate raw workforce and commercial datasets into executive decisions.
 
 <p align="center">
-  👉 <a href="https://andreibat97/github.io/Excel-PowerBI-BusinessDashboardsexcel_hr_case/hr_dashboard.html" target="_blank"><strong>Interactive Dashboard (HR - html dashboard)</strong></a>
+  <img src="excel_hr_case/ss_hr_dashboard.png" alt="Zenco Corp HR & Workplace Analytics Dashboard" width="850">
+</p>
+
+<p align="center">
+  👉 <a href="https://andreibat97.github.io/Excel-PowerBI-BusinessDashboards/excel_hr_case/hr_dashboard.html" target="_blank"><strong>Interactive Dashboard (HR - html dashboard)</strong></a>
 </p>
 
 <p align="center">
